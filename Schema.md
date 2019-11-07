@@ -29,7 +29,7 @@
 | workspace_id | integer   | not null, indexed, foreign key |
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
-* index on `name, unique: true`
+* index on `[name, workspace_id]`, unique: true
 * `workspace_id` references `workspaces`
 
 ## `messages`
@@ -55,3 +55,4 @@
 | updated_at   | datetime  | not null                       |
 * `workspace_id` references `workspaces`
 * `user_id` references `users`
+* index on `[workspace_id, user_id]`, unique: true
