@@ -22,13 +22,13 @@
 * index on `address, unique: true`
 
 ## `channels`
-| column name  | data type | details                   |
-|--------------|-----------|---------------------------|
-| id           | integer   | not null, primary key     |
-| name         | string    | not null, indexed, unique |
-| workspace_id | integer   |                           |
-| created_at   | datetime  | not null                  |
-| updated_at   | datetime  | not null                  |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | integer   | not null, primary key          |
+| name         | string    | not null, indexed, unique      |
+| workspace_id | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
 * index on `name, unique: true`
 * `workspace_id` references `workspaces`
 
@@ -45,13 +45,13 @@
 * `channel_id` references `channels`
 
 ## `workspace_users`
-| column name  | data type | details                           |
-|--------------|-----------|-----------------------------------|
-| id           | bigint    | not null, primary key             |
-| workspace_id | string    | not null, indexed, foreign key    |
-| user_id      | string    | not null, indexed, foreign key    |
-| logged_in    | boolean   | not null, indexed, default: false |
-| created_at   | datetime  | not null                          |
-| updated_at   | datetime  | not null                          |
+| column name  | data type | details                        |
+|--------------|-----------|--------------------------------|
+| id           | bigint    | not null, primary key          |
+| workspace_id | string    | not null, indexed, foreign key |
+| user_id      | string    | not null, indexed, foreign key |
+| logged_in    | boolean   | not null, default: false       |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
 * `workspace_id` references `workspaces`
 * `user_id` references `users`
