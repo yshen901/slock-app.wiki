@@ -38,7 +38,7 @@
 | id          | integer   | not null, primary key          |
 | user_id     | string    | not null, indexed, foreign key |
 | channel_id  | string    | not null, indexed, foreign key |
-| cont ent    | text      | not null                       |
+| content     | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 * `user_id` references `users`
