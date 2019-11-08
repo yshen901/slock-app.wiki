@@ -1,4 +1,4 @@
-### Welcome to the taut wiki!
+### Welcome to the Slock wiki!
 [Slock Live](https://sleck.herokuapp.com/) 
 
 * [MVP List](./MVP-List)
