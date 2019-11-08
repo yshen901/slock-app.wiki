@@ -1,5 +1,5 @@
 ### Welcome to the taut wiki!
-[Taut Live](https://www.heroku.com/) 
+[Slock Live](https://sleck.herokuapp.com/) 
 
 * [MVP List](./MVP-List)
 * [Schema](./Schema)
